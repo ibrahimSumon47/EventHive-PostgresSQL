@@ -132,7 +132,7 @@ First, `WHERE b.status = 'confirmed'` removes all cancelled bookings before any 
 <img width="1916" height="1079" alt="image" src="https://github.com/user-attachments/assets/0675d63e-6058-4175-b1f6-ee17a8ce0d5b" />
 
 ## Viva Video
-- **Video Link:** [Watch Viva Answers](YOUR_VIVA_VIDEO_LINK)
+- **Video Link:** [Watch Viva Answers](https://drive.google.com/file/d/1gcgyH4XFPbkl2U-hg6rBbif2hO6PMx_7/view?usp=sharing)
 
 ## Conclusion
 ## Conclusion
